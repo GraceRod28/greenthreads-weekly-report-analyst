@@ -10,7 +10,7 @@ The case brief says GreenThreads has no data or analytics function: "reporting i
 
 - **Who uses it:** the performance marketer on the six-person marketing team, who already compiles the weekly performance report. No new hire runs it.
 - **How it's used:** open the project, attach the week's channel export, type `weekly report`, and answer two questions (which file, which dates). The draft comes back ready to paste into the weekly performance email to the marketing director, with a source for every number.
-- **Time:** [your estimate from testing: minutes to run and check the draft, against the time the narrative takes by hand].
+- **Time:** About 10 minutes to run "weekly report" and spot-check the two numbers, compared with a Friday afternoon compiling it by hand.
 - **What it won't do:** invent numbers, forecast Denver, list individual customers, or write sustainability claims.
 
 ## Instructions: Persona, Task, Context, Format
