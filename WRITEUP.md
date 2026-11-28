@@ -1,6 +1,6 @@
 # HW#4 Writeup: Performance Marketer's Weekly Report Analyst
 
-**Repository:** [paste your public GitHub repository link]
+**Repository:** https://github.com/GraceRod28/greenthreads-weekly-report-analyst
 
 I built the AI analyst I scoped in HW#1 (opportunity #3): a ChatGPT project that drafts the weekly marketing performance report for GreenThreads' performance marketer and answers their channel and loyalty questions from the team's own files. The performance marketer, who already has a full-time job, runs it by attaching the week's export and typing "weekly report."
 
